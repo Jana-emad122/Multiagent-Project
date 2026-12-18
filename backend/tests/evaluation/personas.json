@@ -1,0 +1,32 @@
+[
+  {
+    "id": "persona-01",
+    "name": "Sarah Chen",
+    "degree": "Computer Science",
+    "year": 3,
+    "skills": [{"name": "Python", "level": "intermediate"}, {"name": "C++", "level": "intermediate"}],
+    "goals": ["Learn AI and Machine Learning", "Find Summer Internship"],
+    "availability": {"weekly_study_hours": 15, "preferred_times": ["evening"]},
+    "expected_skill_gap": "Deep Learning & PyTorch"
+  },
+  {
+    "id": "persona-02",
+    "name": "Ahmed Hassan",
+    "degree": "Artificial Intelligence",
+    "year": 2,
+    "skills": [{"name": "Python", "level": "beginner"}, {"name": "Linear Algebra", "level": "intermediate"}],
+    "goals": ["Prepare for AI research assistant role"],
+    "availability": {"weekly_study_hours": 20, "preferred_times": ["morning"]},
+    "expected_skill_gap": "Machine Learning Foundations"
+  },
+  {
+    "id": "persona-03",
+    "name": "Elena Rostova",
+    "degree": "Data Science",
+    "year": 4,
+    "skills": [{"name": "Python", "level": "advanced"}, {"name": "SQL", "level": "advanced"}, {"name": "Pandas", "level": "advanced"}],
+    "goals": ["Find Data Engineering or NLP Job"],
+    "availability": {"weekly_study_hours": 10, "preferred_times": ["weekend"]},
+    "expected_skill_gap": "Deep Learning & PyTorch"
+  }
+]
